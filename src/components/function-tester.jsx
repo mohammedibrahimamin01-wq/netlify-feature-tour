@@ -1,3 +1,4 @@
+/** @jsxImportSource preact */
 import { useState } from "preact/hooks";
 
 function ExerciseStart({ handleClick, output, children }) {
@@ -57,7 +58,7 @@ export default function FunctionTester({ children }) {
         console.log(err);
         setOutput(
           `Please create your function and
-run \`netlify dev\` in your CLI.`
+run \`netlify dev\` in your CLI.`,
         );
       });
   }
