@@ -2,46 +2,91 @@
 
 # Netlify Feature Tour
 
-**Access this demo site**: https://feature-tour.netlify.app
+**Access this demo site**: [https://feature-tour.netlify.app](https://feature-tour.netlify.app)
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/fad6792e-1c44-44db-bd79-ea74b42b0f89/deploy-status)](https://app.netlify.com/sites/feature-tour/deploys)
 
-## About this example site
+## About this project
 
-This site provides a path to get started learning about Netlify features.
+This project is a tour of Netlify features, built with [Astro](https://astro.build/). It demonstrates:
 
-- 📚 [Docs Getting Started Tutorial](https://docs.netlify.com/get-started/?utm_medium=social&utm_source=github&utm_campaign=devex-ph&utm_content=devex-examples)
+- **Netlify Functions:** Serverless functions for backend logic.
+- **Netlify Forms:** Easy form handling without a backend.
+- **Deploy Previews:** Automatic previews for every pull request.
+- **Instant Rollbacks:** Quick recovery from deployment issues.
 
-## Speedily deploy your own version
+## Tech Stack
 
-Deploy your own version of this example site by selecting the Deploy to Netlify Button below. This will automatically:
+- **Framework:** Astro 7
+- **UI Components:** Preact
+- **Styling:** CSS
+- **Deployment:** Netlify
 
-- Clone a copy of this repo to your own GitHub account
-- Create a new project in your [Netlify account](https://app.netlify.com/?utm_medium=social&utm_source=github&utm_campaign=devex&utm_content=devex-examples), linked to your new repo
-- Create an automated deployment pipeline to watch for changes on your repo
-- Build and deploy your new site
+## Getting Started
 
-[![Deploy To Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify/netlify-feature-tour&utm_medium=social&utm_source=github&utm_campaign=devex&utm_content=devex-examples)
+### Prerequisites
 
-## Install and run this example locally
+- Node.js (v18.14.1+)
+- npm
 
-You can clone this example repo to explore its features and implementation and to run it locally.
+### Installation
 
-```shell
+1. Clone the repository:
 
-# 1. Clone the repository to your local development environment
-git clone git@github.com:netlify/feature-tour.git
+   ```bash
+   git clone <repository-url>
+   cd netlify-feature-tour
+   ```
 
-# 2. Move into the project directory
-cd feature-tour
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-# 3. Install code dependencies
-npm install
+### Local Development
 
-# 4. Install the Netlify CLI to let you locally serve your site using Netlify's features
-npm install -g netlify-cli
+Run the development server:
 
-# 5. Serve your site using Netlify Dev
-netlify dev
-
+```bash
+npm run dev
 ```
+
+The site will be available at `http://localhost:4321`.
+
+### Quality Checks
+
+Format the code:
+
+```bash
+npm run format
+```
+
+Check for linting issues:
+
+```bash
+npm run lint
+```
+
+Run Astro type checks:
+
+```bash
+npx astro check
+```
+
+## Production Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+The output will be in the `dist` directory.
+
+## Deployment
+
+For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md).
+
+## License
+
+This project is licensed under the MIT License.
